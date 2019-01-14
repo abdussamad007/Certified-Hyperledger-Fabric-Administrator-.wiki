@@ -20,7 +20,7 @@ The Details of the Syllabus is given below.
 * Define collection policy for private data
 * Modify or upgrade chaincode
 
-**### Install and Configure Network – 25%**
+### **Install and Configure Network – 25%**
 * Modify the world state database configuration
 * Define initial multi-org configuration policy
 * Configure Ordering service (Kafka)
@@ -30,20 +30,20 @@ The Details of the Syllabus is given below.
 * Generate genesis block
 * Configure service discovery node (e.g. peer and orderer addresses)
 
-**### Diagnostics and Troubleshooting – 15%**
+### **Diagnostics and Troubleshooting – 15%**
 * Query and analyse peer logs
 * Query and analyse CA logs
 * Query and analyse Orderer logs
 * Query and analyse chaincode logs
 
-* ### Membership Service Provider – 20%
+### **Membership Service Provider – 20%
 * Configure ACL
 * Create end user identity
 * Revoke an identity
 * Configure and start Hyperledger Fabric CA
 * Configure Hyperledger Fabric for hardware security module
 
-**### Network Maintenance and Operations – 20%**
+### **Network Maintenance and Operations – 20%**
 * Add a peer to existing organization
 * Create a channel
 * Add an org to a channel
