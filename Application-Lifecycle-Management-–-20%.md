@@ -590,9 +590,32 @@ peer chaincode instantiate -o orderer.example.com:7050 --tls --cafile $ORDERER_C
 
 2018-02-22 16:34:08.698 UTC [main] main -> INFO 003 Exiting.....
 
+* Using only the command-specific options to instantiate the chaincode in a network with TLS disabled:
+
+peer chaincode instantiate -o orderer.example.com:7050 -C mychannel -n mycc -v 1.0 -c '{"Args":
+
+["init","a","100","b","200"]}' -P "AND ('Org1MSP.peer','Org2MSP.peer')"
 
 
-You can install chaincode by uploading a single or multiple GO or NODE files, or you can upload chaincode inside a .zip file. Using a .zip file will maintain your chaincode with a complete directory structure. This will be helpful if you want include packages of dependencies, or use indexes with CouchDB
+2018-02-22 16:34:09.324 UTC [chaincodeCmd] checkChaincodeCmdParams -> INFO 001 Using default escc
+
+2018-02-22 16:34:09.324 UTC [chaincodeCmd] checkChaincodeCmdParams -> INFO 002 Using default vscc
+
+2018-02-22 16:34:24.698 UTC [main] main -> INFO 003 Exiting.....
+
+[peer chaincode invoke example](https://hyperledger-fabric.readthedocs.io/en/release-1.3/commands/peerchaincode.html#peer-chaincode-invoke-example)
+
+[peer chaincode list example](https://hyperledger-fabric.readthedocs.io/en/release-1.3/commands/peerchaincode.html#peer-chaincode-list-example)
+
+[peer chaincode package example](https://hyperledger-fabric.readthedocs.io/en/release-1.3/commands/peerchaincode.html#peer-chaincode-package-example)
+
+[peer chaincode query example](https://hyperledger-fabric.readthedocs.io/en/release-1.3/commands/peerchaincode.html#peer-chaincode-query-example)
+
+[peer chaincode signpackage example](https://hyperledger-fabric.readthedocs.io/en/release-1.3/commands/peerchaincode.html#peer-chaincode-signpackage-example)
+
+[peer chaincode upgrade example](https://hyperledger-fabric.readthedocs.io/en/release-1.3/commands/peerchaincode.html#peer-chaincode-upgrade-example)
+
+
 
 **Instantiate a chaincode**
 
