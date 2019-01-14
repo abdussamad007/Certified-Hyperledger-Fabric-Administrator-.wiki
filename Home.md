@@ -36,7 +36,7 @@ The Details of the Syllabus is given below.
 * Query and analyse Orderer logs
 * Query and analyse chaincode logs
 
-### **Membership Service Provider – 20%
+### **Membership Service Provider – 20%**
 * Configure ACL
 * Create end user identity
 * Revoke an identity
